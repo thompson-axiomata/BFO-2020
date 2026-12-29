@@ -6,6 +6,16 @@
 
 **[Starter kit](axiomata/README.md)**: load it into Oxigraph and run sample queries.
 
+<p align="center"><a href="https://thompson-axiomata.github.io/BFO-2020/"><img src="https://raw.githubusercontent.com/thompson-axiomata/BFO-2020/axiomata-docs/webvowl.png" width="860" alt="WebVOWL graph of Basic Formal Ontology, vocabulary"></a></p>
+
+| | |
+|---|---|
+| **Documentation** | [Term reference with embedded WebVOWL](https://thompson-axiomata.github.io/BFO-2020/) · 36 classes, 40 properties |
+| **Persistent IRI** | <http://purl.obolibrary.org/obo/bfo.owl> ([OBO PURL](https://obofoundry.org/id-policy)) |
+| **Thompson Axiomata namespace** | <https://thompsonaxiomata.com/ns/bfo> |
+| **Atlas record** | <https://thompsonaxiomata.com/atlas/record/bfo/> |
+| **License** | [CC BY 4.0](https://obofoundry.org/ontology/bfo.html) |
+
 This fork is maintained by Brent Alexander Thompson, [Thompson Axiomata LLC](https://thompsonaxiomata.com/). The map and starter kit are independent additions. The ontology is the work of its original authors, whose README and license follow.
 
 ---
