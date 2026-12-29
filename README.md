@@ -1,6 +1,6 @@
 ## <img src="axiomata/mark.svg" width="26" alt="Thompson Axiomata logo"> Basic Formal Ontology (BFO) 2020
 
-[Explore in WebVOWL](https://webvowl.thompsonaxiomata.com/#bfo-official) · [Atlas record](https://thompsonaxiomata.com/atlas/record/bfo/) · [Learn](https://learn.thompsonaxiomata.com/) · [Ontology services](https://thompsonaxiomata.com/services/ontology-development)
+[Explore in WebVOWL](https://webvowl.thompsonaxiomata.com/#bfo-official) · [Atlas record](https://thompsonaxiomata.com/atlas/record/bfo/) · [Learn](https://learn.thompsonaxiomata.com/) · [Ontology services](https://thompsonaxiomata.com/services/ontology-development) · [Official documentation](https://basic-formal-ontology.org/bfo-2020.html)
 
 <a href="axiomata/ontology-map.svg"><img src="axiomata/ontology-map.svg" alt="Basic Formal Ontology (BFO) 2020 architecture: entity, continuants, continuants in detail, occurrents"></a>
 
