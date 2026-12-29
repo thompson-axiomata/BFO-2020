@@ -1,3 +1,25 @@
+## <img src="axiomata/mark.svg" width="26" alt="Thompson Axiomata logo"> Basic Formal Ontology (BFO) 2020
+
+[Explore in WebVOWL](https://webvowl.thompsonaxiomata.com/#bfo-official) · [Atlas record](https://thompsonaxiomata.com/atlas/record/bfo/) · [Learn](https://learn.thompsonaxiomata.com/) · [Ontology services](https://thompsonaxiomata.com/services/ontology-development)
+
+<a href="axiomata/ontology-map.svg"><img src="axiomata/ontology-map.svg" alt="Basic Formal Ontology (BFO) 2020 architecture: entity, continuants, continuants in detail, occurrents"></a>
+
+**[Starter kit](axiomata/README.md)**: load it into Oxigraph and run sample queries.
+
+<p align="center"><a href="https://thompson-axiomata.github.io/BFO-2020/"><img src="https://raw.githubusercontent.com/thompson-axiomata/BFO-2020/axiomata-docs/webvowl.png" width="860" alt="WebVOWL graph of Basic Formal Ontology, vocabulary"></a></p>
+
+| | |
+|---|---|
+| **Documentation** | [Term reference with embedded WebVOWL](https://thompson-axiomata.github.io/BFO-2020/) · 36 classes, 40 properties |
+| **Persistent IRI** | <http://purl.obolibrary.org/obo/bfo.owl> ([OBO PURL](https://obofoundry.org/id-policy)) |
+| **Thompson Axiomata namespace** | <https://thompsonaxiomata.com/ns/bfo> |
+| **Atlas record** | <https://thompsonaxiomata.com/atlas/record/bfo/> |
+| **License** | [CC BY 4.0](https://obofoundry.org/ontology/bfo.html) |
+
+This fork is maintained by Brent Alexander Thompson, [Thompson Axiomata LLC](https://thompsonaxiomata.com/). The map and starter kit are independent additions. The ontology is the work of its original authors, whose README and license follow.
+
+---
+
 # Basic Formal Ontology
 This repository maintains the Basic Formal Ontology (BFO) artifact conformant to the requirements specified in [ISO/IEC 21838‑1](https://www.iso.org/standard/71954.html) for top-level ontologies. BFO contains classes and relations representing content common to all areas of scientific investigation, e.g. object, process, etc. and is used as a top-level architecture by numerous ontologies in the [Open Biomedical and Biomedical Ontologies (OBO) Foundry](https://obofoundry.org/), the [Industrial Ontologies Foundry (IOF)](https://oagi.org/pages/industrial-ontologies), and the [Common Core Ontologies](https://github.com/CommonCoreOntology/CommonCoreOntologies) suite. Ontologies conformant to BFO promote interoperability, standardization, and reuse among domain-level ontologies. 
 
