@@ -79,3 +79,13 @@ graph RL
     classDef BFO fill:#F5AD27,color:#060606
 
   ```
+
+## Basic Formal Ontology Diagrams
+
+Classes and object properties in bfo-core.owl, drawn with [WebVOWL](https://github.com/VisualDataWeb/WebVOWL):
+
+![WebVOWL graph of the classes and object properties in BFO 2020](documentation/images/bfo-core-webvowl.png)
+
+Main branches and selected relations between them:
+
+![Overview of the main BFO 2020 branches and selected relations between them](documentation/images/bfo-core-architecture.svg)
